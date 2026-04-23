@@ -1,0 +1,52 @@
+<div class="container">
+  <header>
+    <h1>Ejercicio frontend</h1>
+    <h3>Base de datos de personajes</h3>
+    <div class="controls">
+      <div class="search-container">
+        <span class="search-icon">🔍︎​</span>
+        <input
+        type="text"
+        [(ngModel)]="filtroNombre"
+        (input)="buscar()"
+        placeholder="Buscar personaje..."
+        class="search-input">
+      </div>
+      <button class="favorites-btn" [class.btn-active]="mostrarSoloFavoritos" (click)="modofavoritos()">
+        {{ mostrarSoloFavoritos ? 'Ver todos' : 'Mis favoritos' }} <span class="star-icon">★</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="character-grid">
+    <div class="card" *ngFor="let p of personajes" (click)="abrirModalPersonaje(p)">
+      <div class="image-placeholder">
+        <img [src]="p.image" [alt]="p.name">
+      </div>
+      <div class="card-info">
+        <p>{{ p.name }}</p>
+        <span
+      class="icon-fav"
+      [class.active]="esFavorito(p.id)"
+      (click)="actualizarFav($event, p.id)">
+      {{ esFavorito(p.id) ? '★' : '☆' }}
+    </span>
+      </div>
+    </div>
+  </main>
+  <footer class="pagination">
+    <button
+      (click)="buscar(paginaActual - 1)"
+      [disabled]="paginaActual === 1">
+      &lt;
+    </button>
+    <button class="active">{{ paginaActual }}</button>
+    <span>de</span>
+    <button>{{ totalPaginas }}</button>
+    <button
+      (click)="buscar(paginaActual + 1)"
+      [disabled]="paginaActual === totalPaginas">
+      &gt;
+    </button>
+  </footer>
+</div>

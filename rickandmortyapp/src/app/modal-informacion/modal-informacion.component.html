@@ -1,0 +1,28 @@
+
+<div class="modal-card">
+
+  <div class="header-close">
+    <button class="btn-cerrar" mat-dialog-close>
+      CERRAR <span>✖</span>
+    </button>
+  </div>
+
+  <div class="content">
+
+    <img [src]="data.image" class="profile-img">
+    <h2 class="name">{{ data.name }}</h2>
+    <div class="badges-grid">
+      <span class="badge blue"><b>Estado:</b> {{ data.status }}</span>
+      <span class="badge purple"><b>Género:</b> {{ data.gender }}</span>
+      <span class="badge green"><b>Especie:</b> {{ data.species }}</span>
+      <span class="badge yellow"><b>Origen:</b> {{ data.origin.name }}</span>
+      <span class="badge orange"><b>Ubicación:</b> {{ data.location.name }}</span>
+    </div>
+
+  </div>
+
+
+</div>
+
+
+

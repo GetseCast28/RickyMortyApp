@@ -1,0 +1,73 @@
+/* Modal estilo */
+.modal-card {
+  padding: 15px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+.header-close {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 5px;
+}
+/* Boton de cerrar */
+.btn-cerrar {
+  background: #ffebee;
+  color: #d32f2f;
+  border: none;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+/* Imagen */
+.profile-img {
+  width: 100%;
+  max-width: 250px;
+  border-radius: 15px;
+  display: block;
+  margin: 0 auto;
+}
+
+.name {
+  margin: 5px 0;
+  font-size: 15px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.badges-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  max-width: 300px;
+}
+
+/* parrafgos de informacion */
+.badge {
+  padding: 4px 12px;
+  border-radius: 15px;
+  font-size: 13px;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.blue   { background-color: #e3f2fd; }
+.purple { background-color: #f3e5f5; }
+.green  { background-color: #e8f5e9; }
+.yellow { background-color: #fffde7; }
+.orange { background-color: #fff3e0; }
+
+b {
+  font-weight: 700;
+  margin-right: 3px;
+}

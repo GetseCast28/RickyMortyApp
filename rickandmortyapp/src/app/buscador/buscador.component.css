@@ -1,0 +1,157 @@
+/* contenedores */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+header h1 {
+  text-align: center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 1.5rem;
+  color: #333;
+}
+
+header h3 {
+  text-align: center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: #333;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.search-container {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  max-width: 300px;
+}
+
+
+.search-icon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-80%);
+  color: #888;
+  font-size: 14px;
+  pointer-events: none;
+}
+
+
+.search-input {
+  width: 70%;
+  padding: 10px 10px 10px 35px !important;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.search-input:focus {
+  border-color: #6200ee;
+}
+/* icono de favoritos */
+.icon-fav {
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: transform 0.2s, color 0.2s;
+  color: #ccc;
+}
+
+.icon-fav:hover {
+  transform: scale(1.2);
+}
+
+.icon-fav.active {
+  color: #1d32ad;
+}
+
+.favorites-btn {
+  background-color: #ffffff;
+  color: #6200ee;
+  border: 2px solid #6200ee;
+  padding: 10px 18px;
+  border-radius: 15px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.favorites-btn.is-active {
+  background-color: #f3e5f5;
+  border-color: #7b1fa2;
+  color: #7b1fa2;
+  transform: translateY(1px);
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.star-icon {
+  font-size: 1.1rem;
+  color: #110892;
+}
+
+/* tarjetas */
+.character-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.image-placeholder img {
+  width: 100%;
+  border-radius: 5px;
+  background-color: #e0e0e0;
+}
+
+.card-info {
+  display: flex;
+  justify-content: space-between;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  align-items: center;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Paginad9 */
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 40px;
+}
+
+.pagination button {
+  border: 1px solid #ddd;
+  background: white;
+  padding: 5px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.pagination button.active {
+  background-color: #e8eaf6;
+  color: #6200ee;
+  border-color: #6200ee;
+}
